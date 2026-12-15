@@ -2,7 +2,7 @@
   "name": "succulents-box-drafter",
   "private": true,
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js test/readonly-api.*.test.mjs"
   },
   "dependencies": {
     "@netlify/blobs": "^8.0.0"
